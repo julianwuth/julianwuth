@@ -17,3 +17,5 @@ During a course on Big Data Analytics, we participated in internal Kaggle compet
 3. [Emotion recognition](https://github.com/julianwuth/big-data-analysis/blob/main/Kaggle%20competitions/Human%20faces.ipynb)
 
 *Note: All competitions and the football project were group projects.*
+
+I also created [playlistsmith](https://github.com/julianwuth/playlistsmith), a Python library with a graphical user interface for clustering a playlist into multiple sub-playlists.
